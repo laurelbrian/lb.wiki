@@ -52,7 +52,7 @@ You would see that I additionally included Metatrader in the manual choice, whil
 * Candlescanner 
 * Tradestation 
 
-Metatrader 5 is another Metatrader alternative that a merchant can utilize and for some brokers who exclusively utilize mechanized exchanging apparatuses. The design is somewhat not the same as Metatrader 4 and a few merchants report glitches with the MT5, obviously every dealer's experience is special and it merits looking at. 
+[Metatrader 5](http://www.prnewswire.com/news-releases/largest-brokers-acknowledge-the-explosive-growth-of-metatrader-5-popularity-583633991.html) is another Metatrader alternative that a merchant can utilize and for some brokers who exclusively utilize mechanized exchanging apparatuses. The design is somewhat not the same as Metatrader 4 and a few merchants report glitches with the MT5, obviously every dealer's experience is special and it merits looking at. 
 
 **Watchfulness is Key** 
 
