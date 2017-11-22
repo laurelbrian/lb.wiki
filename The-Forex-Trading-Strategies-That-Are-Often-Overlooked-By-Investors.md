@@ -15,7 +15,7 @@ The word ‘suffer’ here doesn’t refer to the fact that they are illiterate,
 
 In addition to this, it would also be useful to learn the various ‘tricks’ of math, which helps in accelerating the calculation process. 
 
-For example, let’s say that you are an investor in Poland. The ‘[najlepsza strategia](https://admiralmarkets.pl/education/articles/trading-software/najlepsze-oprogramowanie-do-historycznych-testow-strategii)’ or best strategy, as it would be called, worth considering at a fundamental level is that you will need in addition to all the knowledge that you have gained, would also need to include things like the ability to convert your own currency into that of say, the Euro or the US Dollar, without the need for a calculator, to a high degree of accuracy. 
+For example, let’s say that you are an investor in Poland. The ‘[najlepsza strategia](https://admiralmarkets.pl/education/articles/trading-software/najlepsze-oprogramowanie-do-historycznych-testow-strategii)’ or _best strategy_, as it would be called, worth considering at a fundamental level is that you will need in addition to all the knowledge that you have gained, would also need to include things like the ability to convert your own currency into that of say, the Euro or the US Dollar, without the need for a calculator, to a high degree of accuracy. 
 
 **2) Learn about the various currencies of the world**: This is rather obvious but the truth is that many people in the world of forex are not aware about the various currencies used across the world. 
 
