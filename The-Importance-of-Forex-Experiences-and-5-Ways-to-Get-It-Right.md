@@ -20,7 +20,7 @@ But there is a way to get around this little hassle. All that is needed is to fi
 
 For example, if you were an investor and wanted the necessary forex experiences as it would be called in Dutch, you could get the necessary training from the best local investor you are able to find. 
 
-**2) Practice strategies one at a time **
+**2) Practice strategies one at a time**
 There are countless strategies that you can use for forex trading. And the thing that is most confusing is that they all work, albeit with varying success rates, given that all other factors are the same. 
 
 This makes it a rather tricky affair to start one’s practical training. And with countless options right before you, decisions will also become harder to make and take; creating a dilemma that may seem endless. 
@@ -46,7 +46,7 @@ In such a dilemma, the best way to practice a forex trading strategy is to go fo
 
 The forex experiences here would be to simply go for say, positional trading, if you are planning to exploit sudden market fluctuations and have observed the graphs indicating the same. 
 
-**5) Stay persistent and never give up **
+**5) Stay persistent and never give up**
 This is a rather cliché advice. But at the same time there no better advice than to believe in the old adage that you should never give up in life for anything. The same holds true for forex trading as well. 
 
 The reason this is important is because everyone will make a mess of things in the beginning. It is just how the learning stage is and is something that cannot be avoided in life. Given that this is the case, it is necessary for one to acknowledge this truth about life and learn to persist even if they encounter difficulties and failures along the way. 
