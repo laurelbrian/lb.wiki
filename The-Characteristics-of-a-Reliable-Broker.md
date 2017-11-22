@@ -10,22 +10,27 @@ The first part is fairly simple, although it can be rather difficult and tedious
 Given below are some of the important things that must be considered when you are trying to identify a reliable broker. It should be noted that the below points are applicable whether you are searching for a _reliable broker_ in the United States or say, in Croatia, where incidentally, you would refer to him as a ‘[pouzdan broker](https://admiralmarkets.com.hr/)’. 
 
 **1) Check his credentials**
+
 The first thing that you’ll have to verify is the broker’s credentials. If he is a ‘pouzdan broker’ as you would expect him to be, ensure that his paperwork is in order, be it his registration, license or anything else that is related to this. 
 
 **2) Find out how long he has been practicing** 
+
 Another great sign that he is a reliable broker is that he would be in practice for a very long time. 
 This is fairly obvious because if he wasn’t reliable, he wouldn’t be in practice for long due to a lack of clients.
 
 **3) See if you can find out his personal track record** 
+
 This is rather difficult to find but if you can, it would be an excellent way to get the facts about the broker. 
 The testimony of the broker’s clients are in general far more valuable than any piece of paperwork that you can come across, as it would refer to the practical experience that someone would have had in the past dealing with the client. 
 
 **4) See if he is always available on demand** 
+
 One more excellent sign that he is a reliable broker is that he will always be available to his clients on demand, or at least will respond within a day or so.
 
 You can always try to reach out to him a few times before handing over money to him, just for the sake of checking his promptness. 
 
 **5) Do you personally find him to be appealing?** 
+
 This has more to do with your personal experience with the broker. Unless the person is appealing to you in terms of personality, there is really no point in working with him, because you will never be able to trust him at all. In other words, even if he were a ‘pouzdan broker’, you wouldn’t really like him and consider him to be otherwise due to your personal experience. 
 
 As a whole, it is no doubt that the world of trading is a great way to make money.
