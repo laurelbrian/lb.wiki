@@ -30,8 +30,7 @@ Among these are forts, temples, churches, mosques, cathedrals, memorials and mor
 **4.) Swim With the Dolphins**
 One of the most interesting things that you can experience while in Goa is dolphins, which are fairly common in its waters.
 
-Stretching out into horizon, the waters of the Arabian sea are home to several species of dolphins. 
-Those interested in catching a glimpse of these creatures can easily get onto one of the many boat rides that are available. You can also go for scuba diving and check out the dolphins, if you are really interested in them, for which there are plenty of service providers. 
+Stretching out into horizon, the waters of the Arabian sea are home to several species of dolphins. Those interested in catching a glimpse of these creatures can easily get onto one of the many boat rides that are available. You can also go for scuba diving and check out the dolphins, if you are really interested in them, for which there are plenty of service providers. 
 
 **5.) Scuba Diving**
 Scuba diving is an activity where one gets to dive into the water wearing specialized gear, which includes but isn’t limited to, special diving suit, oxygen cylinders, goggles, swimming fins, etc. With the help of instructors, one can get to see what lies just beneath the vast Arabian sea. There are several companies that have started to provide tourists with scuba diving services. 
