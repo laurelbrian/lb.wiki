@@ -12,7 +12,7 @@ In the case of India, there are certainly numerous women’s safety issues which
 
 To put it differently, the [places suitable for female travelers in India](http://localfoodstravel.com/best-places-in-india-for-solo-female-travelers/) are not necessarily the tourist attractions that are frequently promoted; they might certainly be an amazing place to visit but it must also take into account the safety of women as well. Since this is the case, it would be good for women travelers to know about the tourist places that are best suited for them.
 
-![](https://static.pexels.com/photos/196667/pexels-photo-196667.jpeg)
+![](https://cdn.pixabay.com/photo/2014/12/17/18/59/girl-571808_960_720.jpg)
 
 Given that this is the case, it would be a good idea for women to know about the places suitable for female travelers in India. In the list below is a list of amazing tourist destinations that female travelers will find to be both interesting and safe. 
 
